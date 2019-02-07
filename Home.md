@@ -4,4 +4,4 @@ These are the files that I have generated for printing Daniel Noree's fabulous o
 
 Link to project and guide https://danielnoree.com/the-openrc-f1-build-guide/
 
-Note these files have been created for use on the Ender 3 Pro but may be suitable for use in similar printers.
+Note the files in this repository have been created for use on the Ender 3 Pro but may be suitable for use in similar printers.
